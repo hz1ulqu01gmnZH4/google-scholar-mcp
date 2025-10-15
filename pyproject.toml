@@ -1,0 +1,28 @@
+[project]
+name = "google-scholar-mcp"
+version = "0.1.0"
+description = "A FastMCP server for Google Scholar integration"
+readme = "README.md"
+license = {text = "WTFPL"}
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.5.0",
+    "scholarly>=1.7.0",
+    "free-proxy>=1.1.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]

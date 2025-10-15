@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "google-scholar": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/home/ak/google-scholar-mcp",
+        "server.py"
+      ]
+    }
+  }
+}
