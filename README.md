@@ -56,36 +56,22 @@ python server.py --transport http --port 8000
 
 ### Configuring with Claude Desktop
 
-Add this to your Claude Desktop MCP settings:
+Add this to your Claude Desktop MCP settings (recommended):
 
 ```json
 {
   "mcpServers": {
     "google-scholar": {
-      "command": "uv",
+      "command": "/path/to/google-scholar-mcp/.venv/bin/python",
       "args": [
-        "run",
-        "--directory",
-        "/path/to/google-scholar-mcp",
-        "server.py"
+        "/path/to/google-scholar-mcp/server.py"
       ]
     }
   }
 }
 ```
 
-Or if using Python directly:
-
-```json
-{
-  "mcpServers": {
-    "google-scholar": {
-      "command": "python",
-      "args": ["/path/to/google-scholar-mcp/server.py"]
-    }
-  }
-}
-```
+**Note:** Use the absolute path to the virtual environment's Python to ensure all dependencies are available.
 
 ## Available Tools
 

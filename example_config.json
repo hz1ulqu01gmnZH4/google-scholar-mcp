@@ -1,12 +1,9 @@
 {
   "mcpServers": {
     "google-scholar": {
-      "command": "uv",
+      "command": "/home/ak/google-scholar-mcp/.venv/bin/python",
       "args": [
-        "run",
-        "--directory",
-        "/home/ak/google-scholar-mcp",
-        "server.py"
+        "/home/ak/google-scholar-mcp/server.py"
       ]
     }
   }
